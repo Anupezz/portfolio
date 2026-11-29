@@ -50,7 +50,7 @@ public/             Static files (resume PDF)
 
 ## Notes
 
-This is a frontend-only site. The contact button opens the visitor's email app, so no backend or database is needed.
+The contact button opens the visitor's email app, so no backend or database is needed.
 
 ## Contact
 
