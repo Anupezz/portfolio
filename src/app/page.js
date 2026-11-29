@@ -88,14 +88,14 @@ export default function Home() {
         <a className="scroll-cue" href="#about"><span /> SCROLL TO EXPLORE</a>
       </section>
 
-      <div className="ticker" aria-label="Areas of interest"><div className="ticker-track">{Array(2).fill(["FRONTEND DEVELOPMENT", "UI / UX", "PROBLEM SOLVING", "CREATIVE TECHNOLOGY"]).flat().map((x, i) => <span key={i}>{x}<b>✳</b></span>)}</div></div>
+      <div className="ticker" aria-label="Areas of interest"><div className="ticker-track">{Array(2).fill(["FULL-STACK DEVELOPMENT", "UI / UX", "PROBLEM SOLVING", "CREATIVE TECHNOLOGY"]).flat().map((x, i) => <span key={i}>{x}<b>✳</b></span>)}</div></div>
 
       <section className="section wrap" id="about">
         <motion.div className="section-head" variants={revealVariants} initial="hidden" whileInView="show" viewport={revealViewport}><span className="section-index">01 / ABOUT</span><h2>A little about<br /><em>what I do.</em></h2></motion.div>
         <motion.div className="about-content" variants={revealVariants} initial="hidden" whileInView="show" viewport={revealViewport}>
           <p className="about-lead">I enjoy turning ideas into <span>functional digital products.</span></p>
           <p className="body-copy">I&apos;m pursuing a B.Tech in Computer Science Engineering at Canara Engineering College. I&apos;m interested in full-stack development, intuitive interfaces and solving real-world problems through technology. I value continuous learning, practical experimentation and writing maintainable code.</p>
-          <div className="education-cards"><div className="education-card"><span className="edu-icon"><GraduationCap size={20}/></span><div><span>UNDERGRADUATE</span><strong>Canara Engineering College</strong><small>B.Tech · Computer Science & Engineering</small><small className="edu-year">Expected graduation: 2028</small></div><ArrowUpRight size={16}/></div><div className="education-card"><span className="edu-icon"><Layers3 size={19}/></span><div><span>PRE-UNIVERSITY</span><strong>Canara PU College</strong><small>Pre-University Course (PUC)</small></div><ArrowUpRight size={16}/></div></div><div className="about-meta"><div><span>FOCUS</span><strong>Frontend & Full-Stack Development</strong></div><div><span>BASED IN</span><strong>Mangaluru, India</strong></div><div><span>DEPARTMENT</span><strong>CSE</strong></div></div>
+          <div className="education-cards"><div className="education-card"><span className="edu-icon"><GraduationCap size={20}/></span><div><span>UNDERGRADUATE</span><strong>Canara Engineering College</strong><small>B.Tech · Computer Science & Engineering</small><small className="edu-year">Expected graduation: 2028</small></div><ArrowUpRight size={16}/></div><div className="education-card"><span className="edu-icon"><Layers3 size={19}/></span><div><span>PRE-UNIVERSITY</span><strong>Canara PU College</strong><small>Pre-University Course (PUC)</small></div><ArrowUpRight size={16}/></div></div><div className="about-meta"><div><span>FOCUS</span><strong>Full-Stack Development</strong></div><div><span>BASED IN</span><strong>Mangaluru, India</strong></div><div><span>DEPARTMENT</span><strong>CSE</strong></div></div>
         </motion.div>
       </section>
 
